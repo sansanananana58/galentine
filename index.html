@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nibbis Galentine ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="main-card" class="glass-card">
+        <div id="quiz-container">
+            <div class="score-board">✨ Points: <span id="current-score">0</span> ✨</div>
+            <p id="quiz-question">Loading...</p>
+            <div id="options-grid" class="options-grid"></div>
+            <button id="submit-btn" onclick="checkAnswers()">SUBMIT</button>
+        </div>
+
+        <div id="proposal-section" class="hidden">
+            <h2 class="fancy-title" style="color: white;">Will you be my Galentine?</h2>
+            <div class="btn-group">
+                <button id="yes-btn" onclick="showCelebration()">YES!</button>
+                <button id="no-btn">No</button>
+            </div>
+            <p id="sassy-comment" class="error-text"></p>
+        </div>
+    </div>
+
+    <div id="celebration-screen" class="hidden">
+        <h1 class="fancy-title bigger">Happy Galentine's Day, My Loves! 💖</h1>
+        
+        <div class="final-content">
+            <img src="us.jpeg" alt="Our Photo" class="pop-up-photo">
+            <div class="message-box">
+                <p class="heartfelt-message">
+                    To my favorite three humans: Thank you for being the 'Nibbis' to my world. 🥂
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

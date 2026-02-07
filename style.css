@@ -1,0 +1,159 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('background.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.hidden { display: none !important; }
+
+/* QUIZ BOX STYLES */
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 20px;
+    width: 85%;
+    max-width: 320px; 
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    margin-top: 400px; 
+    color: white;
+}
+
+.score-board {
+    color: white;
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+#quiz-question {
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 8px;
+}
+
+.option-btn {
+    background: rgba(255, 255, 255, 0.4); /* Slightly more solid for contrast */
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    color: black; /* TEXT COLOR CHANGED TO BLACK */
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.option-btn.selected {
+    background: #ff80ab !important;
+    border-color: #ff80ab;
+    color: white; /* Text turns white when selected for better look */
+}
+
+#submit-btn, #yes-btn {
+    margin-top: 15px;
+    background: white;
+    color: #ff80ab;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#no-btn {
+    background: rgba(255,255,255,0.2);
+    color: white;
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.error-text {
+    font-weight: bold;
+    margin-top: 15px;
+    min-height: 24px;
+}
+
+/* CELEBRATION SCREEN STYLES */
+#celebration-screen {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: 
+        linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)), 
+        url('collage1.jpeg') left center / 50% 100% no-repeat, 
+        url('collage2.jpeg') right center / 50% 100% no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    z-index: 9999;
+}
+
+.fancy-title { font-family: 'Dancing Script', cursive; }
+.bigger { 
+    color: #880e4f; /* Darker, sophisticated rose/burgundy */
+    font-size: 2.8rem; /* Slightly larger for impact */
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 4px rgba(216, 27, 96, 0.2); /* Soft aesthetic glow */
+    letter-spacing: 1px;
+    line-height: 1.2;
+    padding: 0 10px;
+}
+
+.final-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.pop-up-photo {
+    width: 280px;
+    max-width: 85%;
+    border: 8px solid white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: popUp 0.8s ease-out;
+}
+
+@keyframes popUp {
+    from { transform: scale(0.5); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.message-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 400px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.heartfelt-message { 
+    color: #4a0e2e; 
+    font-style: italic; 
+    font-size: 1.1rem; 
+    margin: 0;
+}
